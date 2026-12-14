@@ -1,0 +1,100 @@
+/* Minimal projection styles; mathematical labels are explicit in the QMD. */
+.reveal {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 32px;
+  color: #20252b;
+}
+.reveal .slide-background { background-color: #fff; }
+.reveal h1, .reveal h2, .reveal h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  color: #20252b;
+  text-transform: none;
+}
+.reveal h1 { font-size: 1.65em; }
+.reveal h2 { font-size: 1.3em; margin-bottom: 0.65em; }
+.reveal p, .reveal li { line-height: 1.35; }
+.reveal a { color: #245b78; }
+.reveal .math-env {
+  margin: 0.55em 0;
+  padding: 0.35em 0.65em;
+  border-left: 3px solid var(--env-accent, #aabac3);
+  background: var(--env-tint, #f7f8f9);
+}
+.reveal .math-definition {
+  --env-accent: #245b78;
+  --env-tint: #edf3f8;
+  border-left-width: 5px;
+}
+.reveal .math-proposition,
+.reveal .math-lemma {
+  --env-accent: #386b65;
+  --env-tint: #edf5f2;
+}
+.reveal .math-theorem {
+  --env-accent: #56547e;
+  --env-tint: #f1eff7;
+  border-left-width: 4px;
+}
+.reveal .math-corollary {
+  --env-accent: #5a6e3c;
+  --env-tint: #f2f5eb;
+}
+.reveal .math-example {
+  --env-accent: #89622f;
+  --env-tint: #faf3e7;
+}
+.reveal .math-remark {
+  --env-accent: #71808a;
+  --env-tint: #f6f8f9;
+}
+.reveal .math-counterexample {
+  --env-accent: #895548;
+  --env-tint: #f9f1ee;
+}
+.reveal .math-env ol,
+.reveal .math-env ul {
+  margin-top: 0.25em;
+}
+.reveal .math-env > p:first-child { margin-top: 0; }
+.reveal .math-env > p:last-child { margin-bottom: 0; }
+.reveal .math-env p { margin: 0.4em 0; }
+.reveal .env-label {
+  display: block;
+  font-weight: 600;
+  color: var(--env-accent, #20252b);
+  margin-bottom: 0.25em;
+}
+.reveal .columns { gap: 1.3em; }
+/* Opt-in content region: fixed title, balanced blocks, full-sized mathematics. */
+.reveal .slide-content {
+  height: 590px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 0.5em;
+}
+.reveal .slide-content > * {
+  flex: 0 0 auto;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.reveal .slide-content .MathJax_Display { margin: 0.6em 0; }
+.reveal .slide-content .columns { align-items: center; }
+.reveal img { margin: 0; max-width: 100%; }
+.reveal .figure-wide { display: block; width: 100%; height: 420px; object-fit: contain; }
+.reveal .figure-tall { display: block; width: 100%; height: 440px; object-fit: contain; }
+.reveal table { font-size: 0.95em; }
+.reveal table th, .reveal table td { padding: 0.35em 0.55em; }
+.reveal .block-overview table { width: 100%; }
+.reveal .block-overview th:first-child { width: 40%; }
+.reveal .block-overview a { text-decoration: underline; text-underline-offset: 0.13em; }
+.reveal .block-transition h2 {
+  border-bottom: 3px solid #aabac3;
+  padding-bottom: 0.45em;
+}
+.reveal .block-transition > p,
+.reveal .block-transition > ul { max-width: 33em; }
+.reveal .block-transition > ul li + li { margin-top: 0.45em; }
+#title-slide { text-align: left; }
+#title-slide .subtitle { margin-top: 1.2em; }
